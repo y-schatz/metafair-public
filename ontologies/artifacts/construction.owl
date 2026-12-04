@@ -59,7 +59,7 @@
     core:hasFormat formats:MicrosoftWordOpenXmlDocument,
                    formats:OpenDocumentText,
                    formats:PortableDocumentFormat ;
-    rdfs:label "Calculation or Simulation Result"@en .
+    rdfs:label "Calculation / Simulation Result"@en .
 
 ### http://www.hesge.ch/metafair/ontologies/artifacts/construction#DigitalTerrainModel
 :DigitalTerrainModel rdf:type owl:NamedIndividual ,
