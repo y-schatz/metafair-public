@@ -23,45 +23,386 @@ core:field rdf:type owl:AnnotationProperty .
 #    Individuals
 #################################################################
 
-###  http://www.hesge.ch/metafair/ontologies/formats#AutoCADDrawing
-:AutoCADDrawing rdf:type owl:NamedIndividual ,
-                         core:DataFormat ;
-                core:fileExtension "*.dwg" ;
-                rdfs:label "DWG"@en .
+### http://www.hesge.ch/metafair/ontologies/formats#ArchicadProjectFile 
+:ArchicadProjectFile rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ArchicadRelease>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#LibraryPartCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TeamworkMode> ;
+    core:fileExtension "*.pln" ;
+    rdfs:label "PLN"@en .
 
+### http://www.hesge.ch/metafair/ontologies/formats#AstmE573dFileFormat
+:AstmE573dFileFormat rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#Data3DCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#E57Version>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#Image2DCount> ;
+    core:fileExtension "*.e57" ;
+    rdfs:label "E57"@en .
 
-###  http://www.hesge.ch/metafair/ontologies/formats#BuildingCollaborationFormat
-:BuildingCollaborationFormat rdf:type owl:NamedIndividual ;
-                             core:fileExtension "*.bcf" ;
-                             rdfs:label "BCF"@en .
+### http://www.hesge.ch/metafair/ontologies/formats#AudioVideoInterleave
+:AudioVideoInterleave rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#AudioCodec>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#AviVariant>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#VideoCodec> ;
+    core:fileExtension "*.avi" ;
+    rdfs:label "AVI"@en .
 
+### http://www.hesge.ch/metafair/ontologies/formats#AutodeskDrawing
+:AutodeskDrawing rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#DwgVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#InsunitsCode>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ProxyObjectPresence> ;
+    core:fileExtension "*.dwg" ;
+    rdfs:label "DWG"@en .
 
-###  http://www.hesge.ch/metafair/ontologies/formats#CommaSeparatedValues
+### http://www.hesge.ch/metafair/ontologies/formats#CityGeographyMarkupLanguage
+:CityGeographyMarkupLanguage rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CityGmlVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#EncodingMethod>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ThematicModules> ;
+    core:fileExtension "*.gml" ;
+    rdfs:label "CityGML"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#CityJavaScriptObjectNotation
+:CityJavaScriptObjectNotation rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CityJsonVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ExtensionNames>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#GeometryTemplatesPresent> ;
+    core:fileExtension "*.city.json" ;
+    rdfs:label "CityJSON"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#CommaSeparatedValues
 :CommaSeparatedValues rdf:type owl:NamedIndividual ;
-                      core:fileExtension "*.csv" ;
-                      rdfs:label "CSV"@en .
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#Delimiter>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#LineEnding>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#QuoteCharacter> ;
+    core:fileExtension "*.csv" ;
+    rdfs:label "CSV"@en .
 
+### http://www.hesge.ch/metafair/ontologies/formats#CompressedLaserFileFormat
+:CompressedLaserFileFormat rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CompressionMethod>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#LasVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#PointFormatId> ;
+    core:fileExtension "*.laz" ;
+    rdfs:label "LAZ"@en .
 
-###  http://www.hesge.ch/metafair/ontologies/formats#DrawingExchangeFormat
+### http://www.hesge.ch/metafair/ontologies/formats#ComputerNumericalControl
+:ComputerNumericalControl rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ControllerDialect>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ProgramFormat>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ProgramUnits> ;
+    core:fileExtension "*.cnc" ;
+    rdfs:label "CNC"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#DrawingExchangeFormat
 :DrawingExchangeFormat rdf:type owl:NamedIndividual ;
-                       core:fileExtension "*.dxf" ;
-                       rdfs:label "DXF"@en .
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#DxfVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#EntityTypes>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#InsunitsCode> ;
+    core:fileExtension "*.dxf" ;
+    rdfs:label "DXF"@en .
 
+### http://www.hesge.ch/metafair/ontologies/formats#EcoSpold
+:EcoSpold rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#DatasetType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#EcoSpoldVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SystemModel> ;
+    core:fileExtension "*.ecospold" ;
+    rdfs:label "ecoSpold"@en .
 
-###  http://www.hesge.ch/metafair/ontologies/formats#IndustryFoundationClasses
+### http://www.hesge.ch/metafair/ontologies/formats#EnhancedCompressionWavelet
+:EnhancedCompressionWavelet rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#BandCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#CompressionRatio>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#EcwVersion> ;
+    core:fileExtension "*.ecw" ;
+    rdfs:label "ECW"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#EsriFileGeodatabase
+:EsriFileGeodatabase rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#GeodatabaseRelease>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#GeodatabaseType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TopologyCount> ;
+    core:fileExtension "*.gdb" ;
+    rdfs:label "GDB"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#ExtensibleMarkupLanguage
+:ExtensibleMarkupLanguage rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#NamespaceCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RootElementName>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SchemaLanguage> ;
+    core:fileExtension "*.xml" ;
+    rdfs:label "XML"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#GeographicJson
+:GeographicJson rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CoordinateDimension>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#Rfc7946Compliance>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RootObjectType> ;
+    core:fileExtension "*.geojson" ;
+    rdfs:label "GeoJSON"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#GeographicTaggedImageFileFormat
+:GeographicTaggedImageFileFormat rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#BandCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#CompressionMethod>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RasterDataType> ;
+    core:fileExtension "*.tif", "*.tiff" ;
+    rdfs:label "GeoTIFF"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#HierarchicalDataFormat5
+:HierarchicalDataFormat5 rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CompressionFilters>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#Hdf5Version>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ObjectTypes> ;
+    core:fileExtension "*.h5", "*.hdf5" ;
+    rdfs:label "HDF5"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#HyperTextMarkupLanguage
+:HyperTextMarkupLanguage rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CharacterEncoding>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#DocumentTypeDeclaration>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#HtmlVersion> ;
+    core:fileExtension "*.html", "*.htm" ;
+    rdfs:label "HTML"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#IndustryFoundationClasses
 :IndustryFoundationClasses rdf:type owl:NamedIndividual ;
-                           core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ModelViewDefinition> ;
-                           core:fileExtension "*.ifc", "*.ifczip" ;
-                           rdfs:label "IFC"@en .
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ModelViewDefinition>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SchemaVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SerializationMethod> ;
+    core:fileExtension "*.ifc", "*.ifczip" ;
+    rdfs:label "IFC"@en .
 
+### http://www.hesge.ch/metafair/ontologies/formats#InternationalReferenceLifeCycleDataSystemFormat
+:InternationalReferenceLifeCycleDataSystemFormat rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ComplianceSystem>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#DatasetType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#IlcdVersion> ;
+    core:fileExtension "*.ilcd" ;
+    rdfs:label "ILCD"@en .
 
-###  http://www.hesge.ch/metafair/ontologies/formats#JavaScriptObjectNotation
+### http://www.hesge.ch/metafair/ontologies/formats#LandExtensibleMarkupLanguage
+:LandExtensibleMarkupLanguage rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#LandXmlVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#UnitSystem>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#CoordinateSystemDefinition> ;
+    core:fileExtension "*.xml" ;
+    rdfs:label "LandXML"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#JavaScriptObjectNotation
 :JavaScriptObjectNotation rdf:type owl:NamedIndividual ;
-                          core:fileExtension "*.json" ;
-                          rdfs:label "JSON"@en .
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CharacterEncoding>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#JsonSchemaVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RootValueType> ;
+    core:fileExtension "*.json" ;
+    rdfs:label "JSON"@en .
 
+### http://www.hesge.ch/metafair/ontologies/formats#JointPhotographicExpertsGroupFormat
+:JointPhotographicExpertsGroupFormat rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ChromaSubsampling>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ExifOrientation>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#JpegEncoding> ;
+    core:fileExtension "*.jpeg, *.jpg" ;
+    rdfs:label "JPEG"@en .
 
-###  http://www.hesge.ch/metafair/ontologies/formats#PortableDocumentFormat
+### http://www.hesge.ch/metafair/ontologies/formats#Jpeg2000CoreImageFile
+:Jpeg2000CoreImageFile rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#Jpeg2000Profile>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ResolutionLevelCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#WaveletTransform> ;
+    core:fileExtension "*.jp2" ;
+    rdfs:label "JP2"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#LaserFileFormat
+:LaserFileFormat rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#GlobalEncodingFlags>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#LasVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#PointFormatId> ;
+    core:fileExtension "*.las" ;
+    rdfs:label "LAS"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#MicrosoftExcelOpenXmlSpreadsheet
+:MicrosoftExcelOpenXmlSpreadsheet rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CalculationMode>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ExternalLinkCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#WorkbookType> ;
+    core:fileExtension "*.xlsx" ;
+    rdfs:label "XLSX"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#MicrosoftWordOpenXmlDocument
+:MicrosoftWordOpenXmlDocument rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#EmbeddedObjectTypes>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#OoxmlConformance>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TrackChangesEnabled> ;
+    core:fileExtension "*.docx" ;
+    rdfs:label "DOCX"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#Mpeg4Part14
+:Mpeg4Part14 rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#AudioCodec>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ContainerProfile>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#VideoCodec> ;
+    core:fileExtension "*.mp4" ;
+    rdfs:label "MP4"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#NationalMarineElectronicsAssociation
+:NationalMarineElectronicsAssociation rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#NmeaVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SentenceTypes>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TalkerIdentifiers> ;
+    core:fileExtension "*.nmea", "*.log", "*.txt" ;
+    rdfs:label "NMEA"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#NumericalControlProgram
+:NumericalControlProgram rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#Conventions>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#NetcdfFormat>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#UnlimitedDimension> ;
+    core:fileExtension "*.nc" ;
+    rdfs:label "NC"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#NumericalControlTape
+:NumericalControlTape rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ControllerDialect>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ProgramFormat>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ProgramUnits> ;
+    core:fileExtension "*.tap" ;
+    rdfs:label "TAP"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#OpenDocumentText
+:OpenDocumentText rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#EmbeddedObjectTypes>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#OdfVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TrackChangesEnabled> ;
+    core:fileExtension "*.odt" ;
+    rdfs:label "ODT"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#OpenNurbs
+:OpenNurbs rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#OpenNurbsVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RhinoRelease>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#UnitSystem> ;
+    core:fileExtension "*.3dm" ;
+    rdfs:label "3DM"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#PortableDocumentFormat
 :PortableDocumentFormat rdf:type owl:NamedIndividual ;
-                        core:fileExtension "*.pdf" ;
-                        rdfs:label "PDF"@en .
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#EncryptionStatus>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#PdfConformance>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#PdfVersion> ;
+    core:fileExtension "*.pdf" ;
+    rdfs:label "PDF"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#PortableNetworkGraphics
+:PortableNetworkGraphics rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#BitDepth>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ColorType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#InterlaceMethod> ;
+    core:fileExtension "*.png" ;
+    rdfs:label "PNG"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#QuickTimeFileFormat 
+:QuickTimeFileFormat rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#AudioCodec>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TrackTypes>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#VideoCodec> ;
+    core:fileExtension "*.mov" ;
+    rdfs:label "MOV"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#RadioTechnicalCommissionForMaritimeServices
+:RadioTechnicalCommissionForMaritimeServices rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#MessageTypes>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RtcmVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#StationIdentifier> ;
+    core:fileExtension "*.rtcm", "*.rtcm3" ;
+    rdfs:label "RTCM"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#ReCapScan
+:ReCapScan rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#PointColorMode>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ReCapVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ScanCount> ;
+    core:fileExtension "*.rcs" ;
+    rdfs:label "RCS"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#ReceiverIndependentExchangeFormat
+:ReceiverIndependentExchangeFormat rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ObservationFileType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RinexVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SatelliteSystems> ;
+    core:fileExtension "*.rnx", "*.obs", "*.nav" ;
+    rdfs:label "RINEX"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#RevitProjectFile
+:RevitProjectFile rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#DesignOptionCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RevitRelease>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#WorksharingMode> ;
+    core:fileExtension "*.rvt" ;
+    rdfs:label "RVT"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#RobotStructuralAnalysisDesignFile
+:RobotStructuralAnalysisDesignFile rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CalculationEngine>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#LoadCombinationCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RobotRelease> ;
+    core:fileExtension "*.rtd" ;
+    rdfs:label "RTD"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#SciaEngineerProjectFile
+:SciaEngineerProjectFile rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CalculationModule>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ProjectTemplate>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SciaRelease> ;
+    core:fileExtension "*.esa" ;
+    rdfs:label "ESA"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#Shapefile
+:Shapefile rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CoordinateDimension>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ShapeType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TextEncoding> ;
+    core:fileExtension "*.shp" ;
+    rdfs:label "SHP"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#SketchUpModel
+:SketchUpModel rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#FileVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SketchUpRelease>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#UnitSystem> ;
+    core:fileExtension "*.skp" ;
+    rdfs:label "SKP"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#StandardForTheExchangeOfProductModelData
+:StandardForTheExchangeOfProductModelData rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ApplicationProtocol>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#RepresentationMethod>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SchemaEdition> ;
+    core:fileExtension "*.step", "*.stp" ;
+    rdfs:label "STEP"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#StructuralAnalysisFormat
+:StructuralAnalysisFormat rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#LoadCaseCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SafVersion>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#StructuralElementTypes> ;
+    core:fileExtension "*.saf" ;
+    rdfs:label "SAF"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#TerrainTriangulatedIrregularNetwork
+:TerrainTriangulatedIrregularNetwork rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#InterpolationMethod>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TriangleCount>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TriangulationMethod> ;
+    core:fileExtension "*.tin" ;
+    rdfs:label "TIN"@en .
+
+### http://www.hesge.ch/metafair/ontologies/formats#Text
+:Text rdf:type owl:NamedIndividual ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ByteOrderMark>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#CharacterEncoding>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#LineEnding> ;
+    core:fileExtension "*.txt" ;
+    rdfs:label "TXT"@en .
