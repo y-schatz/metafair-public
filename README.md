@@ -160,7 +160,7 @@ Les types ci-dessous correspondent aux valeurs de `core:fieldType` prévues par 
 | `number`  | Valeur numérique.                                                                         | `42`                          |
 | `select`  | Choix parmi une liste de valeurs définies avec `core:enumeratedValue`.                    | `Value A`                     |
 | `text`    | Texte libre.                                                                              | `Description de la ressource` |
-| `label`   | Champ de type étiquette ou valeur textuelle courte, selon le comportement de l’interface. | `Example`                    |
+| `label`   | Champ de type étiquette ou valeur textuelle courte. | `Example`                    |
 
 Les exemples de valeurs sont indicatifs. Le type déclaré dans l’ontologie doit correspondre au type de donnée attendu par l’application.
 
