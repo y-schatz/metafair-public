@@ -14,68 +14,1198 @@
 #    Individuals
 #################################################################
 
-### http://www.hesge.ch/metafair/ontologies/fields#Boolean
-#:Boolean rdf:type owl:NamedIndividual ,
-#                     core:Field ;
-#            core:fieldType "boolean" ;
-#            rdfs:label "Boolean"@en .
+### AcquisitionPlatform
+:AcquisitionPlatform rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Terrestrial", "Mobile", "UAV", "Aircraft", "Satellite" ;
+    rdfs:label "Acquisition Platform"@en .
 
+### AnalysisDimension
+:AnalysisDimension rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "1D", "2D", "3D" ;
+    rdfs:label "Analysis Dimension"@en .
 
-### http://www.hesge.ch/metafair/ontologies/fields#Date
-#:Date rdf:type owl:NamedIndividual ,
-#                     core:Field ;
-#            core:fieldType "date" ;
-#            rdfs:label "Date"@en .
+### AnalysisDomain
+:AnalysisDomain rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Structural", "Thermal", "Energy", "Acoustic", "Hydraulic", "Geotechnical" ;
+    rdfs:label "Analysis Domain"@en .
 
+### AnalysisMethod
+:AnalysisMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "FEM", "FDM", "BEM", "Analytical", "Empirical" ;
+    rdfs:label "Analysis Method"@en .
 
-### http://www.hesge.ch/metafair/ontologies/fields#Label
-#:Label rdf:type owl:NamedIndividual ,
-#                     core:Field ;
-#            core:fieldType "url" ;
-#            rdfs:label "Label"@en .
+### AnalysisType
+:AnalysisType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Linear", "Nonlinear", "Static", "Dynamic", "Modal", "Buckling", "Thermal" ;
+    rdfs:label "Analysis Type"@en .
 
+### ApplicableProductType
+:ApplicableProductType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Applicable Product Type"@en .
 
-### http://www.hesge.ch/metafair/ontologies/fields#Number
-#:Number rdf:type owl:NamedIndividual ,
-#                     core:Field ;
-#            core:fieldType "number" ;
-#            rdfs:label "Number"@en .
+### ApplicationProtocol
+:ApplicationProtocol rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "AP203", "AP214", "AP242" ;
+    rdfs:label "Application Protocol"@en .
 
+### ArchicadRelease
+:ArchicadRelease rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Archicad Release"@en .
 
-### http://www.hesge.ch/metafair/ontologies/fields#Select
-#:Select rdf:type owl:NamedIndividual ,
-#                     core:Field ;
-#            core:fieldType "select" ;
-#            core:enumeratedValue "Value 1" ,
-#                                 "Value 2" ;
-#            rdfs:label "Select"@en .
+### AudioCodec
+:AudioCodec rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "AAC", "MP3", "ALAC", "PCM" ;
+    rdfs:label "Audio Codec"@en .
 
+### AviVariant
+:AviVariant rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "AVI 1.0", "OpenDML AVI 2.0" ;
+    rdfs:label "AVI Variant"@en .
 
-### http://www.hesge.ch/metafair/ontologies/fields#Text
-#:Text rdf:type owl:NamedIndividual ,
-#                     core:Field ;
-#            core:fieldType "text" ;
-#            rdfs:label "Text"@en .
+### BandCount
+:BandCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Band Count"@en .
 
+### BillOfMaterialsType
+:BillOfMaterialsType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "EngineeringBOM", "ManufacturingBOM", "ConstructionBOM", "MaintenanceBOM" ;
+    rdfs:label "Bill of Materials Type"@en .
 
-### http://www.hesge.ch/metafair/ontologies/fields#AuthoringTool
-:AuthoringTool rdf:type owl:NamedIndividual ,
-                     core:Field ;
-            core:fieldType "label" ;
-            rdfs:label "Authoring tool"@en .
+### BitDepth
+:BitDepth rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "1", "2", "4", "8", "16" ;
+    rdfs:label "Bit Depth"@en .
 
+### ByteOrderMark
+:ByteOrderMark rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Present", "Absent" ;
+    rdfs:label "Byte Order Mark"@en .
 
-### http://www.hesge.ch/metafair/ontologies/fields#Discipline
-:Discipline rdf:type owl:NamedIndividual ,
-                     core:Field ;
-            core:fieldType "label" ;
-            rdfs:label "Discipline"@en .
+### CalculationDomain
+:CalculationDomain rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Structural", "Thermal", "Energy", "Hydraulic", "Geotechnical", "Environmental" ;
+    rdfs:label "Calculation Domain"@en .
 
-### http://www.hesge.ch/metafair/ontologies/fields#ModelViewDefinition
-:ModelViewDefinition rdf:type owl:NamedIndividual ,
-                     core:Field ;
-            core:fieldType "select" ;
-            core:enumeratedValue "Coordination View 2.0 (IFC2x3)" ,
-                                 "Reference View (IFC4)" ,
-                                 "Design Transfer View (IFC4)" ;
-            rdfs:label "Model View Definition"@en .
+### CalculationEngine
+:CalculationEngine rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Calculation Engine"@en .
+
+### CalculationMode
+:CalculationMode rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Automatic", "Manual" ;
+    rdfs:label "Calculation Mode"@en .
+
+### CalculationModule
+:CalculationModule rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Structural", "Steel", "Concrete" ;
+    rdfs:label "Calculation Module"@en .
+
+### CaptureViewpoint
+:CaptureViewpoint rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Aerial", "GroundLevel", "Elevated", "Interior", "Exterior" ;
+    rdfs:label "Capture Viewpoint"@en .
+
+### CharacterEncoding
+:CharacterEncoding rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "UTF-8", "UTF-16", "UTF-32", "ISO-8859-1", "Windows-1252" ;
+    rdfs:label "Character Encoding"@en .
+
+### ChromaSubsampling
+:ChromaSubsampling rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "4:4:4", "4:2:2", "4:2:0" ;
+    rdfs:label "Chroma Subsampling"@en .
+
+### CityJsonVersion
+:CityJsonVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "1.0", "1.1", "2.0" ;
+    rdfs:label "CityJSON Version"@en .
+
+### CityModelPurpose
+:CityModelPurpose rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "UrbanPlanning", "Visualization", "Simulation", "AssetManagement", "EnvironmentalAssessment" ;
+    rdfs:label "City Model Purpose"@en .
+
+### CityGmlVersion
+:CityGmlVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "2.0", "3.0" ;
+    rdfs:label "CityGML Version"@en .
+
+### ColorType
+:ColorType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Grayscale", "RGB", "Indexed", "GrayscaleAlpha", "RGBA" ;
+    rdfs:label "Color Type"@en .
+
+### CompressionFilters
+:CompressionFilters rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Compression Filters"@en .
+
+### CompressionMethod
+:CompressionMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "None", "LZW", "DEFLATE", "JPEG", "LASzip" ;
+    rdfs:label "Compression Method"@en .
+
+### CompressionRatio
+:CompressionRatio rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Compression Ratio"@en .
+
+### ComplianceSystem
+:ComplianceSystem rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Compliance System"@en .
+
+### Conformance
+:Conformance rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Transitional", "Strict" ;
+    rdfs:label "Conformance"@en .
+
+### Conventions
+:Conventions rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Conventions"@en .
+
+### CoordinateDimension
+:CoordinateDimension rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "2D", "3D", "XY", "XYZ", "XYM", "XYZM" ;
+    rdfs:label "Coordinate Dimension"@en .
+
+### CoordinatePrecision
+:CoordinatePrecision rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Coordinate Precision"@en .
+
+### CoordinateReferenceSystem
+:CoordinateReferenceSystem rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Coordinate Reference System"@en .
+
+### CoordinateSystemDefinition
+:CoordinateSystemDefinition rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Coordinate System Definition"@en .
+
+### ControllerDialect
+:ControllerDialect rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Fanuc", "Siemens", "Heidenhain", "Haas", "Other" ;
+    rdfs:label "Controller Dialect"@en .
+
+### ContainerProfile
+:ContainerProfile rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Container Profile"@en .
+
+### Data3DCount
+:Data3DCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "3D Data Count"@en .
+
+### DataDimensions
+:DataDimensions rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Data Dimensions"@en .
+
+### DatasetCount
+:DatasetCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Dataset Count"@en .
+
+### DatasetType
+:DatasetType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Activity", "Flow", "Source", "Contact", "Process", "UnitGroup" ;
+    rdfs:label "Dataset Type"@en .
+
+### DataType
+:DataType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Data Type"@en .
+
+### Delimiter
+:Delimiter rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Comma", "Semicolon", "Tab", "Pipe" ;
+    rdfs:label "Delimiter"@en .
+
+### DesignOptionCount
+:DesignOptionCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Design Option Count"@en .
+
+### Discipline
+:Discipline rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Architecture", "Structure", "MEP", "Infrastructure", "Landscape", "Multidisciplinary" ;
+    rdfs:label "Discipline"@en .
+
+### DocumentFunction
+:DocumentFunction rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "TechnicalSpecification", "InstallationGuide", "UserManual", "MaintenanceManual", "Datasheet", "Certificate" ;
+    rdfs:label "Document Function"@en .
+
+### DocumentType
+:DocumentType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "TechnicalReport", "StudyReport", "Specification", "CalculationNote", "InspectionReport", "Other" ;
+    rdfs:label "Document Type"@en .
+
+### DocumentTypeDeclaration
+:DocumentTypeDeclaration rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Document Type Declaration"@en .
+
+### DrawingDiscipline
+:DrawingDiscipline rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Architecture", "Structure", "MEP", "Infrastructure", "Landscape" ;
+    rdfs:label "Drawing Discipline"@en .
+
+### DrawingPurpose
+:DrawingPurpose rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Design", "Construction", "Fabrication", "Installation", "AsBuilt", "Maintenance" ;
+    rdfs:label "Drawing Purpose"@en .
+
+### DrawingUnits
+:DrawingUnits rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Millimeter", "Centimeter", "Meter", "Inch", "Foot" ;
+    rdfs:label "Drawing Units"@en .
+
+### DwgVersion
+:DwgVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "DWG Version"@en .
+
+### DxfVersion
+:DxfVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "DXF Version"@en .
+
+### E57Version
+:E57Version rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "E57 Version"@en .
+
+### EcoSpoldVersion
+:EcoSpoldVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "1", "2" ;
+    rdfs:label "ecoSpold Version"@en .
+
+### EcwVersion
+:EcwVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "ECW Version"@en .
+
+### EmbeddedObjectTypes
+:EmbeddedObjectTypes rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Embedded Object Types"@en .
+
+### EncodingMethod
+:EncodingMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "GML" ;
+    rdfs:label "Encoding Method"@en .
+
+### EncryptionStatus
+:EncryptionStatus rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Encrypted", "Unencrypted" ;
+    rdfs:label "Encryption Status"@en .
+
+### EntityTypes
+:EntityTypes rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Entity Types"@en .
+
+### ElevationReference
+:ElevationReference rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Orthometric", "Ellipsoidal", "Local", "Arbitrary" ;
+    rdfs:label "Elevation Reference"@en .
+
+### ExifOrientation
+:ExifOrientation rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "1", "2", "3", "4", "5", "6", "7", "8" ;
+    rdfs:label "EXIF Orientation"@en .
+
+### ExtensionNames
+:ExtensionNames rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Extension Names"@en .
+
+### ExternalLinkCount
+:ExternalLinkCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "External Link Count"@en .
+
+### FeatureClassification
+:FeatureClassification rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Points", "Lines", "Polygons", "Networks", "AdministrativeBoundaries" ;
+    rdfs:label "Feature Classification"@en .
+
+### FeatureCount
+:FeatureCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Feature Count"@en .
+
+### FileVersion
+:FileVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "File Version"@en .
+
+### FrameRate
+:FrameRate rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Frame Rate"@en .
+
+### FunctionalUnit
+:FunctionalUnit rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Functional Unit"@en .
+
+### GeodatabaseRelease
+:GeodatabaseRelease rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Geodatabase Release"@en .
+
+### GeodatabaseType
+:GeodatabaseType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "File", "Mobile", "Enterprise" ;
+    rdfs:label "Geodatabase Type"@en .
+
+### GeographicExtent
+:GeographicExtent rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Geographic Extent"@en .
+
+### GeographicScale
+:GeographicScale rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Site", "Local", "Regional", "National", "Continental", "Global" ;
+    rdfs:label "Geographic Scale"@en .
+
+### GeographicTheme
+:GeographicTheme rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Buildings", "Transport", "Hydrography", "Topography", "Vegetation", "Utilities", "LandUse" ;
+    rdfs:label "Geographic Theme"@en .
+
+### GeometryTemplatesPresent
+:GeometryTemplatesPresent rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "boolean" ;
+    rdfs:label "Geometry Templates Present"@en .
+
+### GeometryType
+:GeometryType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Solid", "Surface", "Mesh", "Wireframe", "PointCloud", "NURBS" ;
+    rdfs:label "Geometry Type"@en .
+
+### GlobalEncodingFlags
+:GlobalEncodingFlags rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Global Encoding Flags"@en .
+
+### GroundSamplingDistance
+:GroundSamplingDistance rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Ground Sampling Distance"@en .
+
+### Hdf5Version
+:Hdf5Version rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "HDF5 Version"@en .
+
+### HtmlVersion
+:HtmlVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "HTML5", "XHTML 1.0", "XHTML 1.1" ;
+    rdfs:label "HTML Version"@en .
+
+### IlcdVersion
+:IlcdVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "ILCD Version"@en .
+
+### ImageHeight
+:ImageHeight rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Image Height"@en .
+
+### Image2DCount
+:Image2DCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "2D Image Count"@en .
+
+### ImagePurpose
+:ImagePurpose rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Documentation", "Inspection", "Illustration", "Monitoring", "Visualization" ;
+    rdfs:label "Image Purpose"@en .
+
+### ImageSubject
+:ImageSubject rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Image Subject"@en .
+
+### ImageWidth
+:ImageWidth rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Image Width"@en .
+
+### ImpactAssessmentMethod
+:ImpactAssessmentMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Impact Assessment Method"@en .
+
+### ImpactCategory
+:ImpactCategory rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "ClimateChange", "Acidification", "Eutrophication", "ResourceDepletion", "WaterUse", "OzoneDepletion" ;
+    rdfs:label "Impact Category"@en .
+
+### InsunitsCode
+:InsunitsCode rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "INSUNITS Code"@en .
+
+### InterlaceMethod
+:InterlaceMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "None", "Adam7" ;
+    rdfs:label "Interlace Method"@en .
+
+### InterpolationMethod
+:InterpolationMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Linear", "NaturalNeighbor", "NearestNeighbor", "Cubic" ;
+    rdfs:label "Interpolation Method"@en .
+
+### ItemClassification
+:ItemClassification rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Item Classification"@en .
+
+### Jpeg2000Profile
+:Jpeg2000Profile rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Baseline", "Cinema", "Broadcast" ;
+    rdfs:label "JPEG 2000 Profile"@en .
+
+### JpegEncoding
+:JpegEncoding rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Baseline", "Progressive", "Lossless" ;
+    rdfs:label "JPEG Encoding"@en .
+
+### JsonSchemaVersion
+:JsonSchemaVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Draft 4", "Draft 6", "Draft 7", "2019-09", "2020-12" ;
+    rdfs:label "JSON Schema Version"@en .
+
+### LandXmlVersion
+:LandXmlVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "1.0", "1.1", "1.2" ;
+    rdfs:label "LandXML Version"@en .
+
+### LasVersion
+:LasVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "1.0", "1.1", "1.2", "1.3", "1.4" ;
+    rdfs:label "LAS Version"@en .
+
+### LevelOfDetail
+:LevelOfDetail rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "LOD0", "LOD1", "LOD2", "LOD3", "LOD4" ;
+    rdfs:label "Level of Detail"@en .
+
+### LibraryPartCount
+:LibraryPartCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Library Part Count"@en .
+
+### LifeCycleStage
+:LifeCycleStage rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "A1-A3", "A4-A5", "B1-B7", "C1-C4", "D" ;
+    rdfs:label "Life Cycle Stage"@en .
+
+### LineEnding
+:LineEnding rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "LF", "CRLF", "CR" ;
+    rdfs:label "Line Ending"@en .
+
+### LoadCaseCount
+:LoadCaseCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Load Case Count"@en .
+
+### LoadCombinationCount
+:LoadCombinationCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Load Combination Count"@en .
+
+### MachiningOperation
+:MachiningOperation rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Milling", "Turning", "Drilling", "Cutting", "Grinding" ;
+    rdfs:label "Machining Operation"@en .
+
+### MachineConfiguration
+:MachineConfiguration rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "3Axis", "4Axis", "5Axis", "MultiAxis" ;
+    rdfs:label "Machine Configuration"@en .
+
+### MachineType
+:MachineType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Machine Type"@en .
+
+### MeasurementLocation
+:MeasurementLocation rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Measurement Location"@en .
+
+### MeasurementMethod
+:MeasurementMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Direct", "Indirect", "Derived" ;
+    rdfs:label "Measurement Method"@en .
+
+### MeasuredQuantity
+:MeasuredQuantity rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Temperature", "Pressure", "Humidity", "Displacement", "Acceleration", "Flow", "Force" ;
+    rdfs:label "Measured Quantity"@en .
+
+### MessageTypes
+:MessageTypes rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Message Types"@en .
+
+### ModelPurpose
+:ModelPurpose rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Design", "Visualization", "Coordination", "Analysis", "Construction", "Fabrication", "Operation" ;
+    rdfs:label "Model Purpose"@en .
+
+### ModelingMethod
+:ModelingMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Parametric", "Direct", "Procedural", "ScanBased", "Generative" ;
+    rdfs:label "Modeling Method"@en .
+
+### ModelType
+:ModelType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Solid", "Surface", "Mesh", "Wireframe", "PointCloud" ;
+    rdfs:label "Model Type"@en .
+
+### ModelUnits
+:ModelUnits rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Millimeter", "Centimeter", "Meter", "Inch", "Foot" ;
+    rdfs:label "Model Units"@en .
+
+### ModelViewDefinition
+:ModelViewDefinition rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Coordination View 2.0 (IFC2x3)", "Reference View (IFC4)", "Design Transfer View (IFC4)" ;
+    rdfs:label "Model View Definition"@en .
+
+### NmeaVersion
+:NmeaVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "NMEA Version"@en .
+
+### Namespace
+:Namespace rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Namespace"@en .
+
+### NamespaceCount
+:NamespaceCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Namespace Count"@en .
+
+### NetcdfFormat
+:NetcdfFormat rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Classic", "64-bit Offset", "NetCDF-4", "NetCDF-4 Classic" ;
+    rdfs:label "NetCDF Format"@en .
+
+### ObservationFileType
+:ObservationFileType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Observation", "Navigation", "Meteorological" ;
+    rdfs:label "Observation File Type"@en .
+
+### OdfVersion
+:OdfVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "1.2", "1.3" ;
+    rdfs:label "ODF Version"@en .
+
+### OoxmlConformance
+:OoxmlConformance rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Transitional", "Strict" ;
+    rdfs:label "OOXML Conformance"@en .
+
+### OpenNurbsVersion
+:OpenNurbsVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "OpenNURBS Version"@en .
+
+### OrthorectificationMethod
+:OrthorectificationMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Rigorous", "RPC", "DEMBased" ;
+    rdfs:label "Orthorectification Method"@en .
+
+### PageCount
+:PageCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Page Count"@en .
+
+### PdfConformance
+:PdfConformance rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "PDF/A", "PDF/X", "PDF/UA", "None" ;
+    rdfs:label "PDF Conformance"@en .
+
+### PdfVersion
+:PdfVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "1.4", "1.7", "2.0" ;
+    rdfs:label "PDF Version"@en .
+
+### PointColorMode
+:PointColorMode rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "RGB", "Intensity", "None" ;
+    rdfs:label "Point Color Mode"@en .
+
+### PointCount
+:PointCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Point Count"@en .
+
+### PointDensity
+:PointDensity rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Point Density"@en .
+
+### PointFormatId
+:PointFormatId rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Point Format ID"@en .
+
+### PositioningMode
+:PositioningMode rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Absolute", "Relative", "Differential" ;
+    rdfs:label "Positioning Mode"@en .
+
+### ProcessName
+:ProcessName rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Process Name"@en .
+
+### ProcessType
+:ProcessType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "UnitProcess", "SystemProcess", "ForegroundProcess", "BackgroundProcess" ;
+    rdfs:label "Process Type"@en .
+
+### ProductCategory
+:ProductCategory rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Product Category"@en .
+
+### ProgramFormat
+:ProgramFormat rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "GCode", "Proprietary" ;
+    rdfs:label "Program Format"@en .
+
+### ProgramUnits
+:ProgramUnits rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Metric", "Imperial" ;
+    rdfs:label "Program Units"@en .
+
+### ProjectPhase
+:ProjectPhase rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Feasibility", "Design", "Tender", "Construction", "AsBuilt", "Operation", "Decommissioning" ;
+    rdfs:label "Project Phase"@en .
+
+### ProjectionType
+:ProjectionType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Orthographic", "Axonometric", "Isometric", "Perspective" ;
+    rdfs:label "Projection Type"@en .
+
+### ProjectTemplate
+:ProjectTemplate rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Project Template"@en .
+
+### ProxyObjectPresence
+:ProxyObjectPresence rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "boolean" ;
+    rdfs:label "Proxy Object Presence"@en .
+
+### QuantityBasis
+:QuantityBasis rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Count", "Length", "Area", "Volume", "Mass", "Weight" ;
+    rdfs:label "Quantity Basis"@en .
+
+### QuoteCharacter
+:QuoteCharacter rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "DoubleQuote", "SingleQuote", "None" ;
+    rdfs:label "Quote Character"@en .
+
+### RasterDataType
+:RasterDataType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Byte", "UInt16", "Int16", "UInt32", "Int32", "Float32", "Float64" ;
+    rdfs:label "Raster Data Type"@en .
+
+### ReCapVersion
+:ReCapVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "ReCap Version"@en .
+
+### ReconstructionProduct
+:ReconstructionProduct rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "SparsePointCloud", "DensePointCloud", "Mesh", "TexturedMesh", "Orthomosaic" ;
+    rdfs:label "Reconstruction Product"@en .
+
+### ReconstructionStage
+:ReconstructionStage rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "ImageAcquisition", "ImageAlignment", "DenseReconstruction", "Georeferencing" ;
+    rdfs:label "Reconstruction Stage"@en .
+
+### ReferenceYear
+:ReferenceYear rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Reference Year"@en .
+
+### RepresentationMethod
+:RepresentationMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "BRep", "Wireframe", "Surface", "Faceted" ;
+    rdfs:label "Representation Method"@en .
+
+### Resolution
+:Resolution rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Resolution"@en .
+
+### ResolutionLevelCount
+:ResolutionLevelCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Resolution Level Count"@en .
+
+### ResultType
+:ResultType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Scalar", "Vector", "Field", "TimeSeries", "SpatialDistribution" ;
+    rdfs:label "Result Type"@en .
+
+### RevitRelease
+:RevitRelease rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Revit Release"@en .
+
+### Rfc7946Compliance
+:Rfc7946Compliance rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "boolean" ;
+    rdfs:label "RFC 7946 Compliance"@en .
+
+### RhinoRelease
+:RhinoRelease rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Rhino Release"@en .
+
+### RinexVersion
+:RinexVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "2.x", "3.x", "4.x" ;
+    rdfs:label "RINEX Version"@en .
+
+### RobotRelease
+:RobotRelease rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Robot Release"@en .
+
+### RootElementName
+:RootElementName rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Root Element Name"@en .
+
+### RootElementType
+:RootElementType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Object", "Array", "String", "Number", "Boolean", "Null" ;
+    rdfs:label "Root Element Type"@en .
+
+### RootObjectType
+:RootObjectType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Feature", "FeatureCollection", "Geometry" ;
+    rdfs:label "Root Object Type"@en .
+
+### RootValueType
+:RootValueType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Object", "Array", "String", "Number", "Boolean", "Null" ;
+    rdfs:label "Root Value Type"@en .
+
+### RtcmVersion
+:RtcmVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "2.x", "3.x" ;
+    rdfs:label "RTCM Version"@en .
+
+### SafVersion
+:SafVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "SAF Version"@en .
+
+### SamplingRegime
+:SamplingRegime rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Continuous", "Periodic", "EventDriven", "OnDemand" ;
+    rdfs:label "Sampling Regime"@en .
+
+### SatelliteSystems
+:SatelliteSystems rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "GPS", "GLONASS", "Galileo", "BeiDou", "QZSS", "NavIC" ;
+    rdfs:label "Satellite Systems"@en .
+
+### ScanCount
+:ScanCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Scan Count"@en .
+
+### SchemaEdition
+:SchemaEdition rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Schema Edition"@en .
+
+### SchemaLanguage
+:SchemaLanguage rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "XSD", "DTD", "None" ;
+    rdfs:label "Schema Language"@en .
+
+### SchemaUri
+:SchemaUri rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Schema URI"@en .
+
+### SchemaVersion
+:SchemaVersion rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Schema Version"@en .
+
+### SciaRelease
+:SciaRelease rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "SCIA Release"@en .
+
+### SentenceTypes
+:SentenceTypes rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Sentence Types"@en .
+
+### SerializationMethod
+:SerializationMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "IFC-SPF", "IFC-XML", "IFC-ZIP" ;
+    rdfs:label "Serialization Method"@en .
+
+### SensorCategory
+:SensorCategory rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Temperature", "Pressure", "Humidity", "Displacement", "Acceleration", "Flow", "Force" ;
+    rdfs:label "Sensor Category"@en .
+
+### SequenceType
+:SequenceType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Continuous", "TimeLapse", "SlowMotion", "Accelerated" ;
+    rdfs:label "Sequence Type"@en .
+
+### ShapeType
+:ShapeType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Point", "Polyline", "Polygon", "MultiPoint", "PointZ", "PolylineZ", "PolygonZ", "MultiPatch" ;
+    rdfs:label "Shape Type"@en .
+
+### SheetCount
+:SheetCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Sheet Count"@en .
+
+### SimulationScenario
+:SimulationScenario rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Simulation Scenario"@en .
+
+### SketchUpRelease
+:SketchUpRelease rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "SketchUp Release"@en .
+
+### SpatialResolution
+:SpatialResolution rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Spatial Resolution"@en .
+
+### StationIdentifier
+:StationIdentifier rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Station Identifier"@en .
+
+### StructuralElementTypes
+:StructuralElementTypes rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Structural Element Types"@en .
+
+### StructuralModelType
+:StructuralModelType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Frame", "Truss", "Plate", "Shell", "Solid", "Mixed" ;
+    rdfs:label "Structural Model Type"@en .
+
+### StudyDomain
+:StudyDomain rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Structural", "Geotechnical", "Environmental", "Energy", "Acoustic", "Hydraulic", "Transport" ;
+    rdfs:label "Study Domain"@en .
+
+### StudyPhase
+:StudyPhase rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Feasibility", "PreliminaryDesign", "DetailedDesign", "Execution", "Operation" ;
+    rdfs:label "Study Phase"@en .
+
+### StudyType
+:StudyType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Diagnostic", "Feasibility", "Design", "Compliance", "ImpactAssessment" ;
+    rdfs:label "Study Type"@en .
+
+### SurfaceCount
+:SurfaceCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Surface Count"@en .
+
+### SurfaceType
+:SurfaceType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "BareEarth", "ExistingGround", "ProposedGround", "FinishedGround" ;
+    rdfs:label "Surface Type"@en .
+
+### SurveyMethod
+:SurveyMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Static", "RapidStatic", "Kinematic", "RTK", "PPK", "PPP" ;
+    rdfs:label "Survey Method"@en .
+
+### SurveyPurpose
+:SurveyPurpose rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Topographic", "Geodetic", "Cadastral", "Engineering", "Monitoring", "Navigation" ;
+    rdfs:label "Survey Purpose"@en .
+
+### SurveyType
+:SurveyType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Topographic", "Cadastral", "Engineering", "Hydrographic", "AsBuilt" ;
+    rdfs:label "Survey Type"@en .
+
+### SystemBoundary
+:SystemBoundary rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "CradleToGate", "CradleToGrave", "GateToGate", "CradleToCradle" ;
+    rdfs:label "System Boundary"@en .
+
+### SystemModel
+:SystemModel rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Attributional", "Consequential", "CutOff" ;
+    rdfs:label "System Model"@en .
+
+### TalkerIdentifiers
+:TalkerIdentifiers rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Talker Identifiers"@en .
+
+### TeamworkMode
+:TeamworkMode rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Solo", "Teamwork" ;
+    rdfs:label "Teamwork Mode"@en .
+
+### TerrainCoverage
+:TerrainCoverage rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Site", "Urban", "Regional", "National" ;
+    rdfs:label "Terrain Coverage"@en .
+
+### TerrainSurfaceType
+:TerrainSurfaceType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "BareEarth", "ExistingGround", "ProposedGround", "FinishedGround" ;
+    rdfs:label "Terrain Surface Type"@en .
+
+### TextEncoding
+:TextEncoding rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "UTF-8", "UTF-16", "UTF-32", "ISO-8859-1", "Windows-1252" ;
+    rdfs:label "Text Encoding"@en .
+
+### ThematicModules
+:ThematicModules rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Thematic Modules"@en .
+
+### TimeCoverage
+:TimeCoverage rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Time Coverage"@en .
+
+### TopologyCount
+:TopologyCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Topology Count"@en .
+
+### TrackChangesEnabled
+:TrackChangesEnabled rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "boolean" ;
+    rdfs:label "Track Changes Enabled"@en .
+
+### TriangleCount
+:TriangleCount rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "number" ;
+    rdfs:label "Triangle Count"@en .
+
+### TriangulationMethod
+:TriangulationMethod rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Delaunay", "ConstrainedDelaunay" ;
+    rdfs:label "Triangulation Method"@en .
+
+### UnlimitedDimension
+:UnlimitedDimension rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Unlimited Dimension"@en .
+
+### UnitSystem
+:UnitSystem rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Metric", "Imperial" ;
+    rdfs:label "Unit System"@en .
+
+### UrbanCoverage
+:UrbanCoverage rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Building", "Block", "District", "City", "Metropolitan" ;
+    rdfs:label "Urban Coverage"@en .
+
+### UrbanObjectTheme
+:UrbanObjectTheme rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Buildings", "Roads", "Bridges", "Vegetation", "WaterBodies", "Terrain", "StreetFurniture" ;
+    rdfs:label "Urban Object Theme"@en .
+
+### VideoCodec
+:VideoCodec rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "H.264", "H.265", "AV1", "ProRes", "MPEG-4", "MJPEG" ;
+    rdfs:label "Video Codec"@en .
+
+### VideoPurpose
+:VideoPurpose rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Documentation", "Inspection", "Monitoring", "Demonstration", "Training" ;
+    rdfs:label "Video Purpose"@en .
+
+### VideoSubject
+:VideoSubject rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Video Subject"@en .
+
+### WaveletTransform
+:WaveletTransform rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Reversible", "Irreversible" ;
+    rdfs:label "Wavelet Transform"@en .
+
+### WorkbookType
+:WorkbookType rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Workbook", "MacroEnabledWorkbook", "Template" ;
+    rdfs:label "Workbook Type"@en .
+
+### WorkpieceMaterial
+:WorkpieceMaterial rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "text" ;
+    rdfs:label "Workpiece Material"@en .
+
+### WorksharingMode
+:WorksharingMode rdf:type owl:NamedIndividual, core:Field ;
+    core:fieldType "select" ;
+    core:enumeratedValue "Standalone", "Workshared", "Cloud" ;
+    rdfs:label "Worksharing Mode"@en .
