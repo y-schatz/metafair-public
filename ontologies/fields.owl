@@ -298,7 +298,7 @@
 ### DrawingPurpose
 :DrawingPurpose rdf:type owl:NamedIndividual, core:Field ;
     core:fieldType "select" ;
-    core:enumeratedValue "Design", "Construction", "Fabrication", "Installation", "AsBuilt", "Maintenance" ;
+    core:enumeratedValue "Design", "Construction", "Fabrication", "Installation", "As-Built", "Maintenance" ;
     rdfs:label "Drawing Purpose"@en .
 
 ### DrawingUnits
@@ -632,7 +632,7 @@
 ### ModelPurpose
 :ModelPurpose rdf:type owl:NamedIndividual, core:Field ;
     core:fieldType "select" ;
-    core:enumeratedValue "Design", "Visualization", "Coordination", "Analysis", "Construction", "Fabrication", "Operation" ;
+    core:enumeratedValue "Analysis", "Coordination", "Visualization" ;
     rdfs:label "Model Purpose"@en .
 
 ### ModelingMethod
@@ -784,7 +784,7 @@
 ### ProjectPhase
 :ProjectPhase rdf:type owl:NamedIndividual, core:Field ;
     core:fieldType "select" ;
-    core:enumeratedValue "Feasibility", "Design", "Tender", "Construction", "AsBuilt", "Operation", "Decommissioning" ;
+    core:enumeratedValue "Design", "Construction", "Maintenance" ;
     rdfs:label "Project Phase"@en .
 
 ### ProjectionType
@@ -1077,7 +1077,7 @@
 ### SurveyType
 :SurveyType rdf:type owl:NamedIndividual, core:Field ;
     core:fieldType "select" ;
-    core:enumeratedValue "Topographic", "Cadastral", "Engineering", "Hydrographic", "AsBuilt" ;
+    core:enumeratedValue "Topographic", "Cadastral", "Engineering", "Hydrographic", "As-Built" ;
     rdfs:label "Survey Type"@en .
 
 ### SystemBoundary
