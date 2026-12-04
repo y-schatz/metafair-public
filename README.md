@@ -196,6 +196,82 @@ Un même artefact peut ainsi recevoir les champs qui lui sont associés directem
 |:--------|:--------------------------------------------------------------|
 | `0.0.1` | Première version de l’ontologie et de sa structure modulaire. |
 
+## 1.4. Artefacts et formats de données implémentés
+
+### Formats de fichiers
+
+- Archicad Project (`.pln`)
+- ASTM E57 (`.e57`)
+- AVI (`.avi`)
+- DWG (`.dwg`)
+- CityGML (`.gml`)
+- CityJSON (`.city.json`)
+- CSV (`.csv`)
+- LAZ (`.laz`)
+- CNC (`.cnc`)
+- DXF (`.dxf`)
+- ecoSpold (`.ecospold`)
+- ECW (`.ecw`)
+- ESRI File Geodatabase (`.gdb`)
+- XML (`.xml`)
+- GeoJSON (`.geojson`)
+- GeoTIFF (`.tif`, `.tiff`)
+- HDF5 (`.h5`, `.hdf5`)
+- HTML (`.html`, `.htm`)
+- IFC (`.ifc`, `.ifczip`)
+- ILCD (`.ilcd`)
+- LandXML (`.xml`)
+- JSON (`.json`)
+- JPEG (`.jpeg`, `.jpg`)
+- JPEG 2000 (`.jp2`)
+- LAS (`.las`)
+- XLSX (`.xlsx`)
+- DOCX (`.docx`)
+- MP4 (`.mp4`)
+- NMEA (`.nmea`, `.log`, `.txt`)
+- NetCDF (`.nc`)
+- TAP (`.tap`)
+- ODT (`.odt`)
+- OpenNURBS (`.3dm`)
+- PDF (`.pdf`)
+- PNG (`.png`)
+- QuickTime (`.mov`)
+- RTCM (`.rtcm`, `.rtcm3`)
+- ReCap Scan (`.rcs`)
+- RINEX (`.rnx`, `.obs`, `.nav`)
+- Revit Project (`.rvt`)
+- Robot Structural Analysis (`.rtd`)
+- SCIA Engineer (`.esa`)
+- Shapefile (`.shp`)
+- SketchUp (`.skp`)
+- STEP (`.step`, `.stp`)
+- SAF (`.saf`)
+- TIN (`.tin`)
+- Text (`.txt`)
+
+### Artefacts de données (construction)
+
+- Analytical Model
+- Bill of Materials
+- BIM Model
+- Calculation / Simulation Result
+- Digital Terrain Model
+- Environmental Assessment
+- Geospatial Data
+- GNSS Data
+- Image
+- Instrumented Measurement Data
+- Numerical Control File
+- Orthophotograph
+- Photogrammetric Data
+- Product Documentation
+- Sensor Data
+- Technical Drawing
+- Technical Study Report
+- 3D Geospatial Model
+- 3D Model
+- Video
+
 ------------------------------------------------------------------------
 
 # 2. Application web
