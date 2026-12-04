@@ -249,8 +249,10 @@ Un même artefact peut ainsi recevoir les champs qui lui sont associés directem
 - TIN (`.tin`)
 - Text (`.txt`)
 
-### Artefacts de données (construction)
+### Artefacts de données
 
+- 3D Geospatial Model
+- 3D Model
 - Analytical Model
 - Bill of Materials
 - BIM Model
@@ -268,8 +270,6 @@ Un même artefact peut ainsi recevoir les champs qui lui sont associés directem
 - Sensor Data
 - Technical Drawing
 - Technical Study Report
-- 3D Geospatial Model
-- 3D Model
 - Video
 
 ------------------------------------------------------------------------
