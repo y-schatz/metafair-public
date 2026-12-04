@@ -17,10 +17,221 @@
 #    Individuals
 #################################################################
 
-###  http://www.hesge.ch/metafair/ontologies/artifacts/construction#BIMModel
-:BIMModel rdf:type owl:NamedIndividual ,
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#AnalyticalModel
+:AnalyticalModel rdf:type owl:NamedIndividual ,
+                          core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#AnalysisDimension>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#AnalysisDomain>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#AnalysisMethod> ;
+    core:hasFormat formats:RobotStructuralAnalysisDesignFile,
+                   formats:SciaEngineerProjectFile,
+                   formats:StructuralAnalysisFormat ;
+    rdfs:label "Analytical Model"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#BillOfMaterials
+:BillOfMaterials rdf:type owl:NamedIndividual ,
+                          core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#BillOfMaterialsType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ItemClassification>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#QuantityBasis> ;
+    core:hasFormat formats:CommaSeparatedValues,
+                   formats:ExtensibleMarkupLanguage,
+                   formats:MicrosoftExcelOpenXmlSpreadsheet ;
+    rdfs:label "Bill of Materials"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#BimModel
+:BimModel rdf:type owl:NamedIndividual ,
                    core:DataArtifact ;
-          core:hasField <http://www.hesge.ch/metafair/ontologies/fields#AuthoringTool> ,
-                        <http://www.hesge.ch/metafair/ontologies/fields#Discipline> ;
-          core:hasFormat formats:IndustryFoundationClasses ;
-          rdfs:label "BIM Model"@en .
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#Discipline>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ModelPurpose>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ProjectPhase> ;
+    core:hasFormat formats:ArchicadProjectFile,
+                   formats:IndustryFoundationClasses,
+                   formats:RevitProjectFile ;
+    rdfs:label "BIM Model"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#CalculationOrSimulationResult
+:CalculationOrSimulationResult rdf:type owl:NamedIndividual ,
+                                        core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CalculationDomain>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ResultType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SimulationScenario> ;
+    core:hasFormat formats:MicrosoftWordOpenXmlDocument,
+                   formats:OpenDocumentText,
+                   formats:PortableDocumentFormat ;
+    rdfs:label "Calculation or Simulation Result"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#DigitalTerrainModel
+:DigitalTerrainModel rdf:type owl:NamedIndividual ,
+                              core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ElevationReference>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TerrainCoverage>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#TerrainSurfaceType> ;
+    core:hasFormat formats:GeographicTaggedImageFileFormat,
+                   formats:LandExtensibleMarkupLanguage,
+                   formats:TerrainTriangulatedIrregularNetwork ;
+    rdfs:label "Digital Terrain Model"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#EnvironmentalAssessment
+:EnvironmentalAssessment rdf:type owl:NamedIndividual ,
+                                  core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#FunctionalUnit>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ImpactCategory>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#LifeCycleStage> ;
+    core:hasFormat formats:CommaSeparatedValues,
+                   formats:EcoSpold,
+                   formats:InternationalReferenceLifeCycleDataSystemFormat ;
+    rdfs:label "Environmental Assessment"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#GeospatialData
+:GeospatialData rdf:type owl:NamedIndividual ,
+                         core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#FeatureClassification>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#GeographicScale>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#GeographicTheme> ;
+    core:hasFormat formats:EsriFileGeodatabase,
+                   formats:GeographicJson,
+                   formats:Shapefile ;
+    rdfs:label "Geospatial Data"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#GnssData
+:GnssData rdf:type owl:NamedIndividual ,
+                   core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#PositioningMode>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SurveyMethod>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SurveyPurpose> ;
+    core:hasFormat formats:NationalMarineElectronicsAssociation,
+                   formats:RadioTechnicalCommissionForMaritimeServices,
+                   formats:ReceiverIndependentExchangeFormat ;
+    rdfs:label "GNSS Data"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#Image
+:Image rdf:type owl:NamedIndividual ,
+                core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CaptureViewpoint>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ImagePurpose>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ImageSubject> ;
+    core:hasFormat formats:JointPhotographicExpertsGroupFormat,
+                   formats:PortableNetworkGraphics ;
+    rdfs:label "Image"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#InstrumentedMeasurementData
+:InstrumentedMeasurementData rdf:type owl:NamedIndividual ,
+                                      core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#MeasurementLocation>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#MeasurementMethod>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#MeasuredQuantity> ;
+    core:hasFormat formats:HierarchicalDataFormat5,
+                   formats:JavaScriptObjectNotation,
+                   formats:MicrosoftExcelOpenXmlSpreadsheet ;
+    rdfs:label "Instrumented Measurement Data"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#NumericalControlFile
+:NumericalControlFile rdf:type owl:NamedIndividual ,
+                               core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#MachineConfiguration>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#MachiningOperation>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#WorkpieceMaterial> ;
+    core:hasFormat formats:ComputerNumericalControl,
+                   formats:NumericalControlProgram,
+                   formats:NumericalControlTape ;
+    rdfs:label "Numerical Control File"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#Orthophotograph
+:Orthophotograph rdf:type owl:NamedIndividual ,
+                          core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#AcquisitionPlatform>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#GroundSamplingDistance>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#OrthorectificationMethod> ;
+    core:hasFormat formats:EnhancedCompressionWavelet,
+                   formats:GeographicTaggedImageFileFormat,
+                   formats:Jpeg2000CoreImageFile ;
+    rdfs:label "Orthophotograph"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#PhotogrammetricData
+:PhotogrammetricData rdf:type owl:NamedIndividual ,
+                              core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#AcquisitionPlatform>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ReconstructionProduct>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ReconstructionStage> ;
+    core:hasFormat formats:AstmE573dFileFormat,
+                   formats:CompressedLaserFileFormat,
+                   formats:LaserFileFormat ;
+    rdfs:label "Photogrammetric Data"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#ProductDocumentation
+:ProductDocumentation rdf:type owl:NamedIndividual ,
+                                core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#ApplicableProductType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#DocumentFunction>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ProductCategory> ;
+    core:hasFormat formats:HyperTextMarkupLanguage,
+                   formats:MicrosoftWordOpenXmlDocument,
+                   formats:PortableDocumentFormat ;
+    rdfs:label "Product Documentation"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#SensorData
+:SensorData rdf:type owl:NamedIndividual ,
+                     core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#MeasuredQuantity>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SamplingRegime>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#SensorCategory> ;
+    core:hasFormat formats:CommaSeparatedValues,
+                   formats:JavaScriptObjectNotation,
+                   formats:Text ;
+    rdfs:label "Sensor Data"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#TechnicalDrawing
+:TechnicalDrawing rdf:type owl:NamedIndividual ,
+                           core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#DrawingDiscipline>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#DrawingPurpose>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ProjectionType> ;
+    core:hasFormat formats:AutodeskDrawing,
+                   formats:DrawingExchangeFormat,
+                   formats:PortableDocumentFormat ;
+    rdfs:label "Technical Drawing"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#TechnicalStudyReport
+:TechnicalStudyReport rdf:type owl:NamedIndividual ,
+                               core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#StudyDomain>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#StudyPhase>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#StudyType> ;
+    core:hasFormat formats:MicrosoftWordOpenXmlDocument,
+                   formats:OpenDocumentText,
+                   formats:PortableDocumentFormat ;
+    rdfs:label "Technical Study Report"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#ThreeDimensionalGeospatialModel
+:ThreeDimensionalGeospatialModel rdf:type owl:NamedIndividual ,
+                                          core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#CityModelPurpose>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#UrbanCoverage>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#UrbanObjectTheme> ;
+    core:hasFormat formats:CityGeographyMarkupLanguage,
+                   formats:CityJavaScriptObjectNotation,
+                   formats:ReCapScan ;
+    rdfs:label "3D Geospatial Model"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#ThreeDimensionalModel
+:ThreeDimensionalModel rdf:type owl:NamedIndividual ,
+                                core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#GeometryType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ModelingMethod>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#ModelPurpose> ;
+    core:hasFormat formats:OpenNurbs,
+                   formats:SketchUpModel,
+                   formats:StandardForTheExchangeOfProductModelData ;
+    rdfs:label "3D Model"@en .
+
+### http://www.hesge.ch/metafair/ontologies/artifacts/construction#Video
+:Video rdf:type owl:NamedIndividual ,
+                core:DataArtifact ;
+    core:hasField <http://www.hesge.ch/metafair/ontologies/fields#SequenceType>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#VideoPurpose>,
+                  <http://www.hesge.ch/metafair/ontologies/fields#VideoSubject> ;
+    core:hasFormat formats:AudioVideoInterleave,
+                   formats:Mpeg4Part14,
+                   formats:QuickTimeFileFormat ;
+    rdfs:label "Video"@en .
